@@ -178,3 +178,4 @@ Static SPA — deploy the `dist/` folder after `npm run build`:
 - **Cloudflare Pages**: build command = `npm run build`, output dir = `dist`
 
 > For deployed builds, note that MSW's service worker runs in the browser — no server-side changes needed.
+"# App-Graph-Builder" 
